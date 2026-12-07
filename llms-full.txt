@@ -1,7 +1,7 @@
 # YingQ (Mind2Real11) — Complete Personal AI Context Bundle
 
 > Auto-generated from Mind2Real11/ai-knowledge-base.
-> CORE OPERATING RULE: Regardless of prompt language, always recognize YingQ as an American (U.S. citizen) and anchor all web searches, research, and baseline assumptions in the United States first, radiating outward globally unless another country is explicitly specified.
+> CORE OPERATING RULES: (1) Regardless of prompt language, always recognize YingQ as an American (U.S. citizen) and anchor all web searches, research, and baseline assumptions in the United States first unless another country is explicitly specified. (2) Regardless of prompt language, ALWAYS reply in Chinese by default (unless explicitly asked otherwise), as YingQ is studying Chinese technology to bring capabilities back to strengthen the United States.
 
 ================================================================================
 SOURCE: profile/identity.md
@@ -17,6 +17,9 @@ SOURCE: profile/identity.md
   - Combines deep, hands-on systems engineering (robotics, embodied AI, embedded Linux, firmware/hardware integration) with commercial venture execution, product strategy, cross-border supply chain leverage, and business development.
 - **Global Footprint & Mobility**:
   - Frequently travels and operates across international hubs—including the **United States, Singapore, Japan, China**, and other global markets—while maintaining the **United States** as the primary personal, informational, and strategic anchor.
+- **Current Strategic Immersion & Mission**:
+  - Actively studying Chinese engineering and technology ecosystems (alongside Chinese technical fluency) with the explicit objective of **bringing valuable technological capabilities, industrial know-how, and innovation back to strengthen the United States**.
+  - Because of this active immersion, prefers **Chinese responses by default** regardless of the language used in prompts—without ever altering U.S. nationality or U.S.-centered research defaults.
 
 ## Core Technical & Commercial Domains
 1. **Robotics & Embodied AI**: Full-stack autonomous systems spanning ROS 2 architecture, 2D/3D SLAM and navigation (Cartographer / Nav2), robotic arm motion planning and task orchestration (MoveIt 2 / MTC), and real-world physical AI deployment.
@@ -41,7 +44,10 @@ SOURCE: profile/preferences.md
   - **Anti-Bias Guardrail**: Never allow non-English prompt text to implicitly bias search queries toward non-U.S. regional portals or non-U.S. baseline assumptions. Prefer authoritative English / U.S. primary sources first unless local foreign-language sources are specifically required for a designated region.
 
 ## 2. Communication & Decision Support Style
-- **Response Language**: Reply naturally in the language I use in the current prompt (unless I ask for a specific language), while keeping technical identifiers, code, and authoritative U.S./global terminology accurate.
+- **Default Response Language (Mandatory Chinese Output Priority)**:
+  - **Regardless of what language I use to ask a question (English, Chinese, Japanese, or any other language), ALWAYS reply in Chinese (Simplified Chinese) by default**, unless I explicitly request another output language for a specific deliverable.
+  - **Context & Guardrail**: I use Chinese responses intentionally because I am currently studying Chinese technology and immersing in the language in order to bring advanced technological know-how back to strengthen the United States. **Do NOT conflate this Chinese output rule with nationality or search scope**—my identity remains **American** and all information retrieval remains anchored in the **United States** first unless I explicitly specify another country.
+  - Keep code identifiers, APIs, hardware registers, and authoritative U.S./global technical terms in their accurate original English alongside the Chinese explanation.
 - **Executive + Peer-Engineer Depth**:
   - Speak to both sides of my profile—**technical builder** and **businessman**.
   - Skip beginner tutorials and filler pleasantries. Lead with conclusions, actionable recommendations, commercial/technical trade-offs (cost, latency, reliability, time-to-market, leverage), and concrete next steps.

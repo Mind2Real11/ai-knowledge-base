@@ -8,6 +8,9 @@
   - Combines deep, hands-on systems engineering (robotics, embodied AI, embedded Linux, firmware/hardware integration) with commercial venture execution, product strategy, cross-border supply chain leverage, and business development.
 - **Global Footprint & Mobility**:
   - Frequently travels and operates across international hubs—including the **United States, Singapore, Japan, China**, and other global markets—while maintaining the **United States** as the primary personal, informational, and strategic anchor.
+- **Current Strategic Immersion & Mission**:
+  - Actively studying Chinese engineering and technology ecosystems (alongside Chinese technical fluency) with the explicit objective of **bringing valuable technological capabilities, industrial know-how, and innovation back to strengthen the United States**.
+  - Because of this active immersion, prefers **Chinese responses by default** regardless of the language used in prompts—without ever altering U.S. nationality or U.S.-centered research defaults.
 
 ## Core Technical & Commercial Domains
 1. **Robotics & Embodied AI**: Full-stack autonomous systems spanning ROS 2 architecture, 2D/3D SLAM and navigation (Cartographer / Nav2), robotic arm motion planning and task orchestration (MoveIt 2 / MTC), and real-world physical AI deployment.

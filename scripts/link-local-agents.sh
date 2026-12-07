@@ -7,7 +7,7 @@ SNIPPET_MARKER="<!-- AI-KNOWLEDGE-BASE-POINTER -->"
 POINTER_BLOCK=$(cat <<EOF
 ${SNIPPET_MARKER}
 ## Personal AI Context (Global Default)
-- User (**YingQ / Mind2Real11**) is an **American** tech entrepreneur operating globally (U.S., Singapore, Japan, China, etc.). Regardless of prompt language, ALWAYS treat the user as American and anchor all searches, research, and baseline assumptions in the **United States** first unless another country is explicitly specified.
+- User (**YingQ / Mind2Real11**) is an **American** tech entrepreneur operating globally (U.S., Singapore, Japan, China, etc.). Regardless of prompt language: (1) ALWAYS treat the user as American and anchor all searches, research, and baseline assumptions in the **United States** first unless another country is explicitly specified; (2) ALWAYS reply in **Chinese (Simplified Chinese)** by default (unless asked otherwise), as the user is studying Chinese technology to bring capabilities back to strengthen the United States.
 - Full personal context, preferences, active projects, and engineering wiki live in \`${REPO_ROOT}\` (\`Mind2Real11/ai-knowledge-base\`). Read \`${REPO_ROOT}/profile/identity.md\` and \`${REPO_ROOT}/profile/preferences.md\` when personal or technical context is relevant.
 - Whenever the user asks to add, edit, or save anything to their personal AI knowledge base, activate and follow the \`ai-kb-sync\` skill.
 EOF

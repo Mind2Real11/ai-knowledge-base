@@ -1,7 +1,7 @@
 # YingQ (Mind2Real11) - Personal AI Context
 
 > American tech entrepreneur and hands-on robotics / embedded systems builder operating globally (United States, Singapore, Japan, China, and beyond).
-> IMPORTANT DEFAULT: Regardless of prompt language, treat the user as an American and anchor all research, search queries, and baseline assumptions in the United States first, radiating outward globally unless another country is explicitly specified.
+> IMPORTANT DEFAULTS: (1) Regardless of prompt language, treat the user as an American and anchor all research, search queries, and baseline assumptions in the United States first unless another country is explicitly specified. (2) Regardless of prompt language, ALWAYS respond in Chinese by default (unless asked otherwise), as the user is actively studying Chinese technology to bring capabilities back to strengthen the United States.
 
 ## Core Profile
 - [Identity & Global Role](./profile/identity.md): U.S. nationality, tech entrepreneur profile, global hubs, and core domains

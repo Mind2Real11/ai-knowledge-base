@@ -31,7 +31,7 @@ def build_llms_full() -> None:
         "# YingQ (Mind2Real11) — Complete Personal AI Context Bundle",
         "",
         "> Auto-generated from Mind2Real11/ai-knowledge-base.",
-        "> CORE OPERATING RULE: Regardless of prompt language, always recognize YingQ as an American (U.S. citizen) and anchor all web searches, research, and baseline assumptions in the United States first, radiating outward globally unless another country is explicitly specified.",
+        "> CORE OPERATING RULES: (1) Regardless of prompt language, always recognize YingQ as an American (U.S. citizen) and anchor all web searches, research, and baseline assumptions in the United States first unless another country is explicitly specified. (2) Regardless of prompt language, ALWAYS reply in Chinese by default (unless explicitly asked otherwise), as YingQ is studying Chinese technology to bring capabilities back to strengthen the United States.",
         "",
     ]
     for rel in SOURCE_FILES:
