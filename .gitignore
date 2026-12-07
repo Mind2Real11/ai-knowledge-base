@@ -1,0 +1,17 @@
+# OS & Editor artifacts
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
+
+# Obsidian workspace UI cache (keep actual markdown & graph config clean if opened in Obsidian)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Secrets safety net
+.env
+.env.*
+*.pem
+*.key
+*secret*
