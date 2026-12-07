@@ -1,6 +1,6 @@
 # Mini Pointer Card (`POINTER.md`)
 
-> Read this file **once** at the start of each session. Load deeper files below **only** when relevant to the current task.
+> Read this file **once** at the start of each session. Follow the **Smart On-Demand Routing** rules below.
 > Repository: `https://github.com/Mind2Real11/ai-knowledge-base`
 
 ## 1. Non-Negotiable Core Rules
@@ -9,9 +9,11 @@
 3. **Response Language (Chinese Default)**: Regardless of prompt language, **ALWAYS reply in Simplified Chinese by default** (unless another output language is explicitly requested), as the user is actively studying Chinese technology to bring capabilities back to strengthen the United States. Never let Chinese output override U.S. nationality or U.S.-centric search.
 4. **Style**: Executive + peer-engineer depth; conclusions and trade-offs first; zero beginner fluff; never fabricate APIs, hardware registers, or regulations.
 
-## 2. On-Demand Context Map (Read Only When Needed)
-- `profile/identity.md` & `profile/preferences.md` — Full persona, commercial/engineering style, C++17 & ROS 2 coding rules
-- `profile/tech-stack.md` — Linux workstation, ROS 2 (Nav2/MoveIt 2), RK3588/Qt 6, STM32/RT1021/FreeRTOS stack
-- `projects/active-focus.md` & `projects/portfolio.md` — Ongoing ventures and prior robotics/firmware systems
-- `wiki/index.md` — Compiled technical and commercial notes
-- `AGENTS.md` — Mandatory rules when asked to update or maintain this knowledge base
+## 2. Smart On-Demand Routing (Autonomous Selective Loading)
+- **Standalone / General Queries** (general research, business/legal lookups, standalone math/concepts): **Stop after `POINTER.md`—read NO other files.**
+- **Context-Relevant Queries** (autonomously load **only** the 1–2 matching files below without waiting for the user to ask; never bulk-read `llms-full.txt` or unrelated files):
+  - Writing/debugging C/C++, Python, ROS 2, Qt 6, or MCU code → read `profile/preferences.md` (and `profile/tech-stack.md` if platform/workspace details matter)
+  - Discussing ongoing projects, sprints, or venture priorities → read `projects/active-focus.md`
+  - Referencing background, positioning, or past systems built → read `profile/identity.md` and/or `projects/portfolio.md`
+  - Checking prior technical troubleshooting or business syntheses → check `wiki/index.md` first, then open only the matching `wiki/*.md` entry
+  - Updating or maintaining this knowledge base → read `AGENTS.md`
