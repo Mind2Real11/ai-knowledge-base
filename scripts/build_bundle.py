@@ -165,6 +165,28 @@ def build_bundles_and_pages() -> None:
         newline="\n",
     )
 
+    # Generate robots.txt (explicitly allowing Googlebot, Google-Extended, GPTBot, ClaudeBot) & sitemap.xml
+    robots_txt = (
+        "User-agent: *\nAllow: /\n\n"
+        "User-agent: Googlebot\nAllow: /\n\n"
+        "User-agent: Google-Extended\nAllow: /\n\n"
+        "User-agent: GPTBot\nAllow: /\n\n"
+        "User-agent: ClaudeBot\nAllow: /\n\n"
+        f"Sitemap: {PAGES_BASE_URL}/sitemap.xml\n"
+    )
+    (DOCS_DIR / "robots.txt").write_text(robots_txt, encoding="utf-8", newline="\n")
+
+    sitemap_urls = [f"{PAGES_BASE_URL}/", f"{PAGES_BASE_URL}/full.html", f"{PAGES_BASE_URL}/llms-full.txt"] + [
+        f"{PAGES_BASE_URL}/{Path(r).with_suffix('.html').as_posix()}" for r in all_md_rels if r != "POINTER.md"
+    ]
+    sitemap_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"  <url><loc>{u}</loc></url>\n" for u in sitemap_urls)
+        + "</urlset>\n"
+    )
+    (DOCS_DIR / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8", newline="\n")
+
     print(f"Updated {out_file}, synced entrypoints, and generated static Pages in {DOCS_DIR}")
 
 
