@@ -1,9 +1,10 @@
-name: Build llms-full.txt
+name: Build Bundle and Static Pages
 
 on:
   push:
     branches: [main]
     paths:
+      - 'POINTER.md'
       - 'AGENTS.md'
       - 'llms.txt'
       - 'profile/**'
@@ -21,17 +22,17 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Sync entrypoints and generate llms-full.txt
+      - name: Sync entrypoints, llms-full.txt, and static Pages (/docs)
         run: python3 scripts/build_bundle.py
 
       - name: Commit and push if updated
         run: |
-          if git diff --quiet llms-full.txt CLAUDE.md GEMINI.md; then
-            echo "No changes to bundle or entrypoints"
+          if [[ -z "$(git status --porcelain llms-full.txt CLAUDE.md GEMINI.md docs/)" ]]; then
+            echo "No changes to bundle, entrypoints, or docs/"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add llms-full.txt CLAUDE.md GEMINI.md
-          git commit -m "chore(bundle): auto-sync entrypoints and llms-full.txt [skip ci]"
+          git add llms-full.txt CLAUDE.md GEMINI.md docs/
+          git commit -m "chore(bundle): auto-sync entrypoints, llms-full.txt, and static Pages [skip ci]"
           git push

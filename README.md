@@ -27,6 +27,7 @@ ai-knowledge-base/
 ├── wiki/                     # 4. AI-Compiled Persistent Knowledge Graph
 │   └── index.md              #    Master catalog of synthesized notes
 ├── log.md                    # Chronological changelog of context updates
+├── docs/                     # Auto-generated static GitHub Pages site (do NOT hand-edit)
 ├── scripts/
 │   ├── build_bundle.py       # Cross-platform (Win/Linux/macOS) bundle & entrypoint builder
 │   ├── build-llms-txt.sh     # POSIX wrapper calling build_bundle.py
@@ -43,5 +44,7 @@ ai-knowledge-base/
   Run `./scripts/link-local-agents.sh` once to register global context pointers.
 - **Web Platforms with GitHub Connectors (Claude Projects, ChatGPT, Gemini)**:
   Connect `Mind2Real11/ai-knowledge-base` directly via native GitHub integration.
-- **Any Other Web LLM**:
-  Attach or paste `llms-full.txt` at the start of a session.
+- **Any Other Web LLM (Static GitHub Pages — No Crawl Blocks)**:
+  - Mini Pointer Card (Homepage): `https://mind2real11.github.io/ai-knowledge-base/`
+  - Single-Page Full Bundle (HTML): `https://mind2real11.github.io/ai-knowledge-base/full.html`
+  - Single-Page Full Bundle (Text): `https://mind2real11.github.io/ai-knowledge-base/llms-full.txt`

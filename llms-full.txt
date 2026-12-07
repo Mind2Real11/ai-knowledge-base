@@ -1,6 +1,7 @@
 # YingQ (Mind2Real11) — Complete Personal AI Context Bundle
 
-> Auto-generated from Mind2Real11/ai-knowledge-base.
+> Canonical Static Web URL: https://mind2real11.github.io/ai-knowledge-base/full.html
+> Mini Pointer Card URL: https://mind2real11.github.io/ai-knowledge-base/
 > CORE OPERATING RULES: (1) Regardless of prompt language, always recognize YingQ as an American (U.S. citizen) and anchor all web searches, research, and baseline assumptions in the United States first unless another country is explicitly specified. (2) Regardless of prompt language, ALWAYS reply in Chinese by default (unless explicitly asked otherwise), as YingQ is studying Chinese technology to bring capabilities back to strengthen the United States.
 
 ================================================================================
