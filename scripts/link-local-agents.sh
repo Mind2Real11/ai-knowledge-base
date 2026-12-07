@@ -38,5 +38,13 @@ PY
 replace_or_append_pointer "${HOME}/.claude/CLAUDE.md"
 replace_or_append_pointer "${HOME}/.codex/AGENTS.md"
 replace_or_append_pointer "${HOME}/.agents/rules/ai-knowledge-base.md"
+replace_or_append_pointer "${HOME}/.gemini/GEMINI.md"
+replace_or_append_pointer "${HOME}/.gemini/config/GEMINI.md"
 
-echo "Done! Local CLI agents now automatically load pure-English personal context from ${REPO_ROOT}."
+mkdir -p "${HOME}/.gemini/config/skills" "${HOME}/.claude/skills"
+if [[ -d "${HOME}/.agents/skills/ai-kb-sync" ]]; then
+  ln -sfn "${HOME}/.agents/skills/ai-kb-sync" "${HOME}/.gemini/config/skills/ai-kb-sync"
+  ln -sfn "${HOME}/.agents/skills/ai-kb-sync" "${HOME}/.claude/skills/ai-kb-sync"
+fi
+
+echo "Done! All Orca workspaces (Gemini, Claude Code, Codex) now automatically load pure-English personal context from ${REPO_ROOT}."
