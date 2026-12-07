@@ -4,11 +4,12 @@ on:
   push:
     branches: [main]
     paths:
+      - 'AGENTS.md'
       - 'llms.txt'
       - 'profile/**'
       - 'projects/**'
       - 'wiki/**'
-      - 'scripts/build-llms-txt.sh'
+      - 'scripts/build_bundle.py'
   workflow_dispatch:
 
 jobs:
@@ -20,17 +21,17 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate llms-full.txt
-        run: bash scripts/build-llms-txt.sh
+      - name: Sync entrypoints and generate llms-full.txt
+        run: python3 scripts/build_bundle.py
 
       - name: Commit and push if updated
         run: |
-          if git diff --quiet llms-full.txt; then
-            echo "No changes to llms-full.txt"
+          if git diff --quiet llms-full.txt CLAUDE.md GEMINI.md; then
+            echo "No changes to bundle or entrypoints"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add llms-full.txt
-          git commit -m "chore(bundle): auto-update llms-full.txt [skip ci]"
+          git add llms-full.txt CLAUDE.md GEMINI.md
+          git commit -m "chore(bundle): auto-sync entrypoints and llms-full.txt [skip ci]"
           git push

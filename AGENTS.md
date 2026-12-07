@@ -42,8 +42,9 @@ When explicitly instructed by the user to add, update, or archive information in
    - Active business/technical initiatives → `projects/active-focus.md`
    - Synthesized technical or business knowledge → `wiki/` (and update `wiki/index.md`)
    - Keep `raw/` strictly immutable as unedited source material.
-3. **Rebuild Bundle & Sync**:
-   - Run `bash scripts/build-llms-txt.sh` to regenerate `llms-full.txt`.
+3. **Rebuild Bundle & Sync (Cross-Platform: Windows / Linux / macOS)**:
+   - Always pull latest remote commits first (`git pull --rebase`) before editing when working across multiple machines.
+   - Run `python3 scripts/build_bundle.py` (or `python scripts/build_bundle.py` on Windows) to sync `CLAUDE.md` / `GEMINI.md` and regenerate `llms-full.txt`. (GitHub Actions also rebuilds these automatically on push if Python is unavailable locally.)
    - Record a concise entry in `log.md`, then commit and push to `origin main`.
 4. **Zero Secrets Policy**:
    - Never commit API keys, tokens, credentials, private keys, or sensitive personal identification numbers.
