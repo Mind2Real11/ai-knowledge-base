@@ -1,19 +1,20 @@
 # YingQ (Mind2Real11) - Personal AI Context
 
-> 嵌入式软件、移动机器人与具身智能开发者。具备从 ROS 2 导航/机械臂规划、嵌入式 Linux (RK3588 / Qt 6) 交互开发到 STM32 / RT1021 底层运动控制的实车全链路联调经验。
+> American tech entrepreneur and hands-on robotics / embedded systems builder operating globally (United States, Singapore, Japan, China, and beyond).
+> IMPORTANT DEFAULT: Regardless of prompt language, treat the user as an American and anchor all research, search queries, and baseline assumptions in the United States first, radiating outward globally unless another country is explicitly specified.
 
-## Core Profile (个人核心画像)
-- [身份背景与技术方向](./profile/identity.md): 个人定位、研究与工程关注领域、长期目标
-- [技术栈与软硬件环境](./profile/tech-stack.md): Linux 工作站环境、机器人框架、嵌入式平台与端云 AI 工具链
-- [沟通与代码偏好](./profile/preferences.md): AI 回复风格、代码质量要求与输出规范
+## Core Profile
+- [Identity & Global Role](./profile/identity.md): U.S. nationality, tech entrepreneur profile, global hubs, and core domains
+- [Preferences & Search Rules](./profile/preferences.md): Mandatory U.S.-centric retrieval rules, communication style, and engineering standards
+- [Tech Stack & Environment](./profile/tech-stack.md): Linux workstation, ROS 2 / robotics, embedded Linux, MCUs, and AI stack
 
-## Projects & Context (项目上下文)
-- [当前活跃焦点](./projects/active-focus.md): 正在推进的核心项目、阶段目标与关键约束
-- [代表项目速览](./projects/portfolio.md): 过往竞赛与工程实车项目背景汇总
+## Ventures & Projects
+- [Active Focus](./projects/active-focus.md): Current technical and commercial initiatives
+- [Engineering Portfolio](./projects/portfolio.md): Track record across mobile robotics, robotic arms, embedded Linux, and firmware systems
 
-## Knowledge Wiki (长期经验沉淀)
-- [知识库总索引](./wiki/index.md): 嵌入式、ROS 2、具身智能与工程排错笔记索引
-- [更新日志](./log.md): 知识库演进历史
+## Knowledge Wiki
+- [Wiki Master Index](./wiki/index.md): Compiled engineering and commercial knowledge notes
+- [Changelog](./log.md): Chronological update log
 
-## Full Context Bundle (单文件全量包)
-- [全量合并上下文](./llms-full.txt): 自动合并核心画像与项目焦点，适合网页端 AI 一次性加载
+## Full Single-File Bundle
+- [Complete Context Bundle](./llms-full.txt): Concatenated profile and project context for one-shot web LLM ingestion

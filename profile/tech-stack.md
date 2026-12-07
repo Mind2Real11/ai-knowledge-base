@@ -1,35 +1,30 @@
-# Tech Stack & Environment（技术栈与开发环境）
+# Tech Stack & Workstation Environment
 
-## 主力工作站环境
-- **操作系统**：Linux（日常主开发环境，重度终端与命令行工作流）
-- **本地常用工作空间约定**：
-  - `/home/ying/robot_ws` — 机器人开发工作空间
-  - `/home/ying/embodiedIntelligence_ws` — 具身智能相关工作空间
-  - `/home/ying/project` — 综合与硬件工程目录（如嘉立创 EDA / 硬件协同项目）
-  - `/home/ying/ai-knowledge-base` — 本个人 AI 知识库本地路径
+## Primary Development Environment
+- **Operating System**: Linux (primary workstation OS; CLI-first workflow)
+- **Local Workspace Layout**:
+  - `/home/ying/robot_ws` — Mobile robotics & ROS 2 workspace
+  - `/home/ying/embodiedIntelligence_ws` — Embodied AI & manipulation workspace
+  - `/home/ying/project` — Hardware / PCB & integrated systems projects
+  - `/home/ying/ai-knowledge-base` — Portable personal AI context repository
 
-## 编程语言
-- **主力语言**：C / C++（嵌入式底层、ROS 2 节点、Qt 6）、Python（算法验证、ROS 2 脚本、MicroPython、AI 工具链）
-- **辅助语言**：Bash / Shell（Linux 构建与自动化脚本）、HTML/CSS/JS（Qt WebEngine / Web OTA 前端交互）
+## Programming Languages
+- **Core**: C, C++ (embedded systems, ROS 2 nodes, Qt 6), Python (robotics scripting, AI pipelines, MicroPython)
+- **Supporting**: Bash / Shell automation, TypeScript / JavaScript / HTML / CSS (Qt WebEngine / WebChannel UIs & Web OTA dashboards)
 
-## 机器人与仿真软件栈
-- **核心中间件**：ROS 2（熟悉 ROS 2 Humble 生态、colcon 构建系统、URDF/Xacro）
-- **移动导航**：Cartographer 2D SLAM、Nav2 导航栈
-- **机械臂操作**：MoveIt 2、MoveIt Task Constructor (MTC) 避障规划与抓取放置
-- **通信协议**：MQTT、UART 串口自定义帧协议、LoRa、WebSocket / HTTP
+## Robotics & Embodied AI Stack
+- **Middleware & Build**: ROS 2 (Humble), `colcon`, URDF / Xacro
+- **SLAM & Navigation**: Cartographer 2D, Nav2
+- **Manipulation**: MoveIt 2, MoveIt Task Constructor (MTC)
+- **Protocols**: MQTT, custom framed UART, LoRa, WebSocket / REST
 
-## 嵌入式与硬件平台
-- **MPU / 边缘计算板**：RK3588 / ELF2（嵌入式 Linux）
-- **MCU / 实时控制**：STM32（如 STM32F103 等）、NXP i.MX RT1021、ESP32-S3
-- **RTOS 与固件框架**：FreeRTOS、MicroPython、自定义 UART Bootloader / OTA
-- **执行机构与底盘**：麦克纳姆轮底盘、全向轮运动控制、多车视觉协同
+## Embedded Linux & Hardware Platforms
+- **Edge Compute / MPU**: Rockchip RK3588 / ELF2 (Embedded Linux)
+- **MCUs & Real-Time Control**: STM32 (STM32F103, etc.), NXP i.MX RT1021, ESP32-S3
+- **RTOS & Firmware**: FreeRTOS, MicroPython, custom UART bootloaders & wireless OTA
+- **Actuation & Mobility**: Mecanum and omnidirectional wheel kinematics, multi-robot visual coordination
 
-## AI 与端云技术
-- **端侧 AI**：板端大模型部署（RK3588 NPU / 边缘推理）
-- **云端 AI 接口**：DeepSeek API、阿里云 DashScope ASR（语音识别）
-- **日常 AI 协作工具**：Antigravity、Claude Code、Codex 及各大网页端大模型
-
-## 待补充工具偏好（后续随时口头补充）
-- [ ] 常用单片机开发工具链（如 Keil / STM32CubeIDE / CLion / PlatformIO / OpenOCD）：*（待补充）*
-- [ ] 常用 PCB / 结构设计工具（如立创 EDA 等）：*（待补充）*
-- [ ] 现役主力测试硬件型号清单：*（待补充）*
+## AI & Cloud/Edge Stack
+- **Edge Inference**: On-board LLM and vision deployment on embedded Linux / NPU hardware
+- **Model & Speech APIs**: LLM APIs, streaming ASR integration
+- **AI Agent Workflow**: Antigravity, Claude Code, Codex, and major web LLM platforms

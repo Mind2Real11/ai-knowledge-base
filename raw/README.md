@@ -1,13 +1,10 @@
-# Raw Sources（原始素材投递目录）
+# Raw Sources (`raw/`)
 
-本目录用于存放**未经改动的原始参考资料**（Karpathy LLM Wiki 模式中的只读层 `raw/`）：
+Immutable dropzone for unedited reference materials (the read-only layer in the Karpathy LLM Wiki architecture):
 
-- 技术文章、芯片参考手册摘录、论文笔记草稿
-- 有价值的排错终端日志、串口抓包记录
-- 与某个 AI 的长篇深度讨论导出记录
+- Technical papers, datasheets, regulatory/market briefs, and architecture references
+- Raw hardware/ROS 2 debugging logs and protocol captures
+- Exported transcripts or research notes
 
-## 使用方式
-把文件放进 `raw/` 后，直接对本地 AI 说：
-> *“读取 `raw/xxx.md`，把核心结论整理合并到 `wiki/` 里并更新目录。”*
-
-**规则**：AI 只读取本目录作为事实依据，不会篡改或删除这里的原始文件。
+## Operating Rule
+AI agents treat `raw/` as read-only ground truth: extract, synthesize, and cross-link insights into `wiki/` without altering or deleting original files here.

@@ -1,15 +1,15 @@
-# Knowledge Wiki Index（长期知识库索引）
+# Knowledge Wiki Index (`wiki/index.md`)
 
-> 本目录存放经 AI 提炼、去重并结构化组织的个人技术沉淀与踩坑笔记。使用双向链接或相对路径组织。
+> Master catalog of AI-compiled, deduplicated technical and commercial notes.
 
-## 1. 机器人与具身智能 (ROS 2 / SLAM / MoveIt 2)
-- *（暂无词条——后续可将 Nav2 调参、TF 树排错、MoveIt 2 配置经验沉淀至此）*
+## 1. Global Business, Strategy & Market Notes
+- *(No entries yet — cross-border operations, U.S./global market notes, and venture playbooks compile here)*
 
-## 2. 嵌入式 Linux 与上位机交互 (RK3588 / Qt 6 / C++)
-- *（暂无词条——后续可将板端交叉编译、NPU 部署、Qt 6 WebChannel 通信经验沉淀至此）*
+## 2. Robotics & Embodied AI (ROS 2 / SLAM / MoveIt 2)
+- *(No entries yet — Nav2 tuning, TF2 debugging, and manipulation architectures compile here)*
 
-## 3. 单片机与实时运动控制 (STM32 / RT1021 / FreeRTOS)
-- *（暂无词条——后续可将串口协议设计、OTA Bootloader、底盘 PID/运动学解算经验沉淀至此）*
+## 3. Embedded Linux & Edge AI (RK3588 / Qt 6 / C++)
+- *(No entries yet — cross-compilation, NPU deployment, and HMI patterns compile here)*
 
-## 4. 开发工具链与个人效率工作流
-- *（暂无词条——后续可将 Linux 环境配置、AI 协作技巧沉淀至此）*
+## 4. Real-Time Firmware & Connected Hardware (STM32 / RT1021 / FreeRTOS)
+- *(No entries yet — bootloader design, UART framing, and motion control notes compile here)*

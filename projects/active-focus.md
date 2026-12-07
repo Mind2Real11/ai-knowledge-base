@@ -1,24 +1,12 @@
-# Active Focus & Current Projects（当前活跃项目与焦点）
+# Active Focus & Current Initiatives
 
-> 本文件记录近期正在推进的任务与工程焦点，方便跨对话、跨 AI 无缝承接进度。
+> Tracks ongoing commercial ventures, active engineering sprints, and strategic priorities across sessions.
 
-## 1. [已上线] 个人跨平台 AI 知识库 (`Mind2Real11/ai-knowledge-base`)
-- **当前状态**：基础架构、模块化个人画像与 `llms-full.txt` 自动编译流水线已搭建完成。
-- **后续计划**：在日常开发与排错过程中持续向 `profile/`、`projects/` 与 `wiki/` 沉淀经验。
+## 1. [Active] Portable Cross-Platform AI Knowledge Base (`Mind2Real11/ai-knowledge-base`)
+- **Status**: Core modular English profile, U.S.-anchored research guardrails, and automated `llms-full.txt` build pipeline deployed.
+- **Objective**: Maintain a unified, vendor-neutral personal context layer across CLI agents and web AI platforms while traveling globally.
 
-## 2. [进行中 / 待补充] 机器人与具身智能方向课题
-- **关联工作区**：`/home/ying/embodiedIntelligence_ws`、`/home/ying/robot_ws`
-- **当前阶段目标**：*（待补充——下次直接告诉 AI 你近期正在攻克的具体项目或实验目标即可自动填入）*
-- **关键软硬件约束**：*（待补充）*
-- **近期卡点 / 待解决问题**：*（待补充）*
-
----
-
-<!-- 
-新增活跃项目模板：
-## [状态] 项目名称
-- **一句话目标**：
-- **技术栈 / 硬件平台**：
-- **当前进度与关键决策**：
-- **下一步待办**：
--->
+## 2. [Active / Expandable] Robotics, Embodied AI & Hardware Commercialization
+- **Local Workspaces**: `/home/ying/embodiedIntelligence_ws`, `/home/ying/robot_ws`, `/home/ying/project`
+- **Current Focus**: *(TBD — add active commercial ventures, product prototypes, or R&D milestones as needed)*
+- **Key Constraints & Targets**: *(TBD)*

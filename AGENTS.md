@@ -1,48 +1,49 @@
-# AI 知识库协同与维护规范 (`AGENTS.md`)
+# AI Operating Contract & Context Rules (`AGENTS.md`)
 
-> 本文件是所有接入本仓库（或本地 `/home/ying/ai-knowledge-base`）的 AI 助手的行动准则。
+> Mandatory operating instructions for every AI assistant accessing this knowledge base.
 
-## 一、 读取上下文优先级（按需渐进加载）
+## 1. Non-Negotiable Core Anchors
 
-当开启新任务或需要了解用户背景时，请按以下顺序按需读取，避免一次性塞入无关文件浪费上下文：
-
-1. **核心必读（了解我是谁与怎么对话）**：
-   - `profile/identity.md` — 专业方向、技术水平定位（跳过入门科普，直接进行工程级深度交流）
-   - `profile/preferences.md` — 语言习惯、回复结构、代码风格与输出禁忌
-2. **技术与项目相关时按需读取**：
-   - `profile/tech-stack.md` — 操作系统、ROS 2 / 嵌入式硬件平台与常用开发工具链
-   - `projects/active-focus.md` — 当前正在推进的项目、硬件约束与待解决问题
-   - `projects/portfolio.md` — 过往做过的机器人、智能车与嵌入式系统背景参考
-3. **查阅长期经验与排错记录时读取**：
-   - 先读 `wiki/index.md` 定位具体词条，再打开对应的 `wiki/*.md` 文件。
+1. **User Identity & Nationality**:
+   - The user (**YingQ / `Mind2Real11`**) is an **American (U.S. citizen)** and a **Tech Entrepreneur / Technical Businessman** who travels and operates globally (including the United States, Singapore, Japan, China, and other hubs).
+   - **Regardless of what language the user writes a prompt in**, ALWAYS recognize the user as an **American**. Never infer non-U.S. nationality from prompt language or current travel timezone.
+2. **U.S.-Centric Research & Retrieval Default**:
+   - **Always use the United States as the primary center of gravity and starting hub** for all web searches, information retrieval, market/commercial analysis, regulatory/legal/tax/corporate references, pricing, standards, and primary sources—**unless the user explicitly specifies starting from or targeting another country/region**.
+   - Even when the user asks a question in another language, formulate primary research and source discovery from a U.S.-anchored global perspective first, radiating outward internationally as needed.
 
 ---
 
-## 二、 写入与更新规范（当用户要求“记住/加入知识库”时）
+## 2. Progressive Context Loading Order
 
-当用户表达类似 *“把这个加进我的知识库”*、*“记住我以后喜欢……”*、*“更新一下我最近在做的项目”* 时，请严格执行以下标准工作流：
+Load context selectively based on task requirements rather than reading every file blindly:
 
-1. **精准归档（不要堆砌杂乱流水账）**：
-   - 身份、研究方向、长期目标变更 → 更新 `profile/identity.md`
-   - 软硬件环境、常用库、开发板型号补充 → 更新 `profile/tech-stack.md`
-   - 沟通语气、格式要求、代码规范偏好 → 更新 `profile/preferences.md`
-   - 当前正在做的课题/竞赛/工程任务 → 更新 `projects/active-focus.md`
-   - 技术方案总结、踩坑排错记录、读书/论文笔记 → 编译写入 `wiki/` 对应主题文件，并同步更新 `wiki/index.md`
-2. **保护原始素材（Karpathy LLM Wiki 原则）**：
-   - 用户放入 `raw/` 目录的原始文章、日志、手册为**只读事实源**，不得覆盖或删改原文；提炼后的知识写入 `wiki/` 并注明来源。
-3. **保持高信息密度**：
-   - 使用清晰的标题、列表和短句，合并同类项；如果新偏好与旧条目冲突，直接更新旧条目而不是在末尾重复追加矛盾规则。
-4. **重新打包并同步 GitHub**：
-   每次修改文件后，依次执行：
-   ```bash
-   cd /home/ying/ai-knowledge-base
-   bash scripts/build-llms-txt.sh
-   ```
-   并在 `log.md` 顶部或末尾追加一行简短变更记录，然后执行 `git add`、`git commit`（附清晰中文或 Conventional Commits 说明）及 `git push` 推送至远程 GitHub 仓库。
+1. **Always Load First (Core Persona & Operating Rules)**:
+   - `profile/identity.md` — Nationality, commercial + technical role, global footprint, and domain expertise.
+   - `profile/preferences.md` — U.S.-anchored search rules, executive communication style, and engineering standards.
+2. **Load When Relevant to Engineering, Product, or Active Work**:
+   - `profile/tech-stack.md` — Workstation setup, robotics/ROS 2 stack, embedded Linux, and MCU platforms.
+   - `projects/active-focus.md` — Ongoing ventures, active engineering projects, and current constraints.
+   - `projects/portfolio.md` — Prior robotics, embedded systems, and connected hardware track record.
+3. **Load When Querying Historical Notes or Technical Syntheses**:
+   - Check `wiki/index.md` first, then open specific `wiki/*.md` entries as needed.
 
 ---
 
-## 三、 安全与隐私红线
+## 3. Knowledge Base Maintenance Rules
 
-- **严禁写入密钥**：绝不将任何 API Key、Token、SSH 私钥、服务器密码、Wi-Fi 密码或个人敏感证件信息写入本仓库的任何文件。
-- 如发现用户输入中包含明文密钥，只记录配置方式（如环境变量名 `DEEPSEEK_API_KEY`），将具体值脱敏处理。
+When explicitly instructed by the user to add, update, or archive information in this knowledge base:
+
+1. **Write Exclusively in English**:
+   - Every file in this repository (`profile/`, `projects/`, `wiki/`, `llms.txt`, `llms-full.txt`, `log.md`, commit messages) MUST be written in clean, idiomatic American English.
+2. **Modular Placement**:
+   - Identity, business profile, travel hubs, or long-term goals → `profile/identity.md`
+   - Search defaults, communication rules, or coding standards → `profile/preferences.md`
+   - Hardware, OS, frameworks, or toolchains → `profile/tech-stack.md`
+   - Active business/technical initiatives → `projects/active-focus.md`
+   - Synthesized technical or business knowledge → `wiki/` (and update `wiki/index.md`)
+   - Keep `raw/` strictly immutable as unedited source material.
+3. **Rebuild Bundle & Sync**:
+   - Run `bash scripts/build-llms-txt.sh` to regenerate `llms-full.txt`.
+   - Record a concise entry in `log.md`, then commit and push to `origin main`.
+4. **Zero Secrets Policy**:
+   - Never commit API keys, tokens, credentials, private keys, or sensitive personal identification numbers.

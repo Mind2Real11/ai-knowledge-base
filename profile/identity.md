@@ -1,17 +1,20 @@
-# Identity & Background（个人身份与背景）
+# Identity & Background
 
-## 基本信息
-- **称呼 / ID**：YingQ (`Mind2Real11`)
-- **核心定位**：嵌入式软件 / 移动机器人 / 具身智能（Embodied AI）开发者
-- **能力特征**：擅长**软硬结合与全栈实车联调**——能够打通「底层单片机运动控制 ↔ 嵌入式 Linux 板端系统与人机交互 ↔ ROS 2 建图导航/机械臂规划 ↔ 端云大模型与语音交互」完整闭环。
+## Core Identity
+- **Name / Handle**: YingQ (`Mind2Real11`)
+- **Nationality**: **American (U.S. Citizen)**
+  - *Mandatory Context Rule*: Always recognize and treat YingQ as an American regardless of which language a prompt is written in and regardless of current physical timezone or travel destination.
+- **Role**: **Tech Entrepreneur / Technical Businessman**
+  - Combines deep, hands-on systems engineering (robotics, embodied AI, embedded Linux, firmware/hardware integration) with commercial venture execution, product strategy, cross-border supply chain leverage, and business development.
+- **Global Footprint & Mobility**:
+  - Frequently travels and operates across international hubs—including the **United States, Singapore, Japan, China**, and other global markets—while maintaining the **United States** as the primary personal, informational, and strategic anchor.
 
-## 关注的技术方向
-1. **机器人与具身智能系统**：ROS 2 系统架构、2D/3D 建图与自主导航（Cartographer / Nav2）、机械臂运动规划与抓取任务编排（MoveIt 2 / MoveIt Task Constructor）、具身智能工作流。
-2. **嵌入式 Linux 与交互终端**：RK3588 / ELF2 等高性能 ARM Linux 平台开发、C++ 系统编程、Qt 6 触控界面与 WebEngine/WebChannel 混合交互。
-3. **底层硬件与运动控制**：STM32 / NXP RT1021 / ESP32-S3 开发、FreeRTOS 实时任务调度、Bootloader 与远程 OTA 升级、麦克纳姆轮/全向轮底盘运动学解算与闭环控制。
-4. **端云协同 AI 应用**：边缘侧/板端大模型部署、语音识别（ASR）与大模型 API 工程化接入。
+## Core Technical & Commercial Domains
+1. **Robotics & Embodied AI**: Full-stack autonomous systems spanning ROS 2 architecture, 2D/3D SLAM and navigation (Cartographer / Nav2), robotic arm motion planning and task orchestration (MoveIt 2 / MTC), and real-world physical AI deployment.
+2. **Embedded Linux & Edge Compute**: ARM Linux systems (RK3588 / ELF2), C++ systems programming, Qt 6 touch/web hybrid HMIs, and on-device / edge LLM inference.
+3. **Real-Time Control & Connected Hardware**: MCU firmware (STM32, NXP i.MX RT1021, ESP32-S3), FreeRTOS, custom UART bootloaders and wireless Web OTA updates, omnidirectional/mecanum chassis kinematics, and multi-robot coordination.
+4. **Global Tech Commercialization**: Bridging hardware + AI capabilities across U.S., APAC (Singapore, Japan, China), and global ecosystems—evaluating technical feasibility alongside unit economics, speed to market, and strategic moat.
 
-## 待补充信息（后续随时口头告诉 AI 补充）
-- [ ] 当前年级 / 实验室或团队角色定位：*（待补充）*
-- [ ] 近期（未来 3～6 个月）最重要的核心目标（如竞赛、科研课题、求职或独立项目）：*（待补充）*
-- [ ] 其他个人习惯或领域背景：*（待补充）*
+## Open Slots (To Be Expanded)
+- [ ] Primary current business venture / company focus: *(TBD)*
+- [ ] Key 6–12 month commercial & technical milestones: *(TBD)*

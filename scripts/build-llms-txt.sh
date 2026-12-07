@@ -8,13 +8,13 @@ OUT_FILE="${REPO_ROOT}/llms-full.txt"
   echo "# YingQ (Mind2Real11) — Complete Personal AI Context Bundle"
   echo ""
   echo "> Auto-generated from Mind2Real11/ai-knowledge-base."
-  echo "> Feed or attach this single file to any AI assistant (ChatGPT, Claude, Gemini, DeepSeek, Kimi, etc.) so it immediately understands YingQ's background, tech stack, active projects, and communication/coding rules."
+  echo "> CORE OPERATING RULE: Regardless of prompt language, always recognize YingQ as an American (U.S. citizen) and anchor all web searches, research, and baseline assumptions in the United States first, radiating outward globally unless another country is explicitly specified."
   echo ""
 
   for file in \
     "profile/identity.md" \
-    "profile/tech-stack.md" \
     "profile/preferences.md" \
+    "profile/tech-stack.md" \
     "projects/active-focus.md" \
     "projects/portfolio.md" \
     "wiki/index.md"
