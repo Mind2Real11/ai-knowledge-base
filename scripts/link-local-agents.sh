@@ -27,5 +27,6 @@ append_pointer() {
 
 append_pointer "${HOME}/.claude/CLAUDE.md"
 append_pointer "${HOME}/.codex/AGENTS.md"
+append_pointer "${HOME}/.agents/rules/ai-knowledge-base.md"
 
-echo "Done! Local CLI agents now automatically recognize ${REPO_ROOT}."
+echo "Done! Local CLI agents (Claude Code, Codex, Antigravity) now automatically recognize ${REPO_ROOT}."
