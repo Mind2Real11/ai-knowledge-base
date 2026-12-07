@@ -20,14 +20,16 @@
 
 Load context selectively based on task requirements rather than reading every file blindly:
 
-1. **Always Load First (Core Persona & Operating Rules)**:
+1. **Session-Start Entry (`POINTER.md`)**:
+   - Read `POINTER.md` once at the start of a session for core identity, U.S.-anchored search rules, Chinese output priority, and the on-demand file map.
+2. **Core Persona & Operating Rules (When Deeper Detail Is Needed)**:
    - `profile/identity.md` — Nationality, commercial + technical role, global footprint, and domain expertise.
    - `profile/preferences.md` — U.S.-anchored search rules, executive communication style, and engineering standards.
-2. **Load When Relevant to Engineering, Product, or Active Work**:
+3. **Load When Relevant to Engineering, Product, or Active Work**:
    - `profile/tech-stack.md` — Workstation setup, robotics/ROS 2 stack, embedded Linux, and MCU platforms.
    - `projects/active-focus.md` — Ongoing ventures, active engineering projects, and current constraints.
    - `projects/portfolio.md` — Prior robotics, embedded systems, and connected hardware track record.
-3. **Load When Querying Historical Notes or Technical Syntheses**:
+4. **Load When Querying Historical Notes or Technical Syntheses**:
    - Check `wiki/index.md` first, then open specific `wiki/*.md` entries as needed.
 
 ---

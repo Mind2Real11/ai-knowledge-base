@@ -10,6 +10,7 @@ Designed as a single source of truth across CLI agents, IDE assistants, and web 
 
 ```text
 ai-knowledge-base/
+├── POINTER.md                # Mini Pointer Card (~200 tokens, read once per session)
 ├── AGENTS.md                 # Core operating rules and context loading order for AI agents
 ├── CLAUDE.md                 # Auto-synced copy of AGENTS.md (Windows-compatible regular file)
 ├── GEMINI.md                 # Auto-synced copy of AGENTS.md (Windows-compatible regular file)

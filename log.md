@@ -1,4 +1,5 @@
 # Knowledge Base Changelog (`log.md`)
 
+- **2026-12-07**: Added `POINTER.md` (Mini Pointer Card) as the lightweight once-per-session bootstrap entry and linked repository URL across global Orca agent configs.
 - **2026-12-07**: Added mandatory default Chinese response rule across all prompt languages (supporting active study of Chinese technology to bring capabilities back to strengthen the United States, while keeping U.S. nationality and U.S.-centric search defaults strictly decoupled).
 - **2026-12-07**: Initialized pure-English `Mind2Real11/ai-knowledge-base` architecture (`profile/`, `projects/`, `raw/`, `wiki/`, `llms.txt`, and `llms-full.txt` automation); recorded American nationality, global tech entrepreneur profile (U.S., Singapore, Japan, China), and mandatory U.S.-centric research defaults.

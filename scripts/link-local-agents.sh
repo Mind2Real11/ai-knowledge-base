@@ -2,14 +2,15 @@
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+REPO_URL="https://github.com/Mind2Real11/ai-knowledge-base"
 
 SNIPPET_MARKER="<!-- AI-KNOWLEDGE-BASE-POINTER -->"
 POINTER_BLOCK=$(cat <<EOF
 ${SNIPPET_MARKER}
-## Personal AI Context (Global Default)
-- User (**YingQ / Mind2Real11**) is an **American** tech entrepreneur operating globally (U.S., Singapore, Japan, China, etc.). Regardless of prompt language: (1) ALWAYS treat the user as American and anchor all searches, research, and baseline assumptions in the **United States** first unless another country is explicitly specified; (2) ALWAYS reply in **Chinese (Simplified Chinese)** by default (unless asked otherwise), as the user is studying Chinese technology to bring capabilities back to strengthen the United States.
-- Full personal context, preferences, active projects, and engineering wiki live in \`${REPO_ROOT}\` (\`Mind2Real11/ai-knowledge-base\`). Read \`${REPO_ROOT}/profile/identity.md\` and \`${REPO_ROOT}/profile/preferences.md\` when personal or technical context is relevant.
-- Whenever the user asks to add, edit, or save anything to their personal AI knowledge base, activate and follow the \`ai-kb-sync\` skill.
+## Personal AI Knowledge Base (Session Bootstrap)
+- **Knowledge Base URL**: \`${REPO_URL}\` (local mirror: \`${REPO_ROOT}\`)
+- **Mandatory Session-Start Step (Once per Session)**: At the start of each new conversation, **read the Mini Pointer Card \`POINTER.md\` once first** (read \`${REPO_ROOT}/POINTER.md\` if available locally; otherwise fetch \`POINTER.md\` from \`${REPO_URL}\` via \`gh api repos/Mind2Real11/ai-knowledge-base/contents/POINTER.md -H "Accept: application/vnd.github.raw"\` or \`git\`) and strictly follow its core identity, U.S.-anchored search default, and default Chinese response rule throughout the session.
+- **On-Demand & Sync Rules**: Do not re-read \`POINTER.md\` on subsequent turns, and only load deeper files (\`profile/\`, \`projects/\`, \`wiki/\`) when relevant. Whenever asked to add, edit, or sync knowledge base entries, activate and follow the \`ai-kb-sync\` skill (or \`AGENTS.md\` in \`${REPO_URL}\`).
 EOF
 )
 
@@ -27,11 +28,11 @@ idx = text.find(marker)
 prefix = text[:idx].rstrip()
 path.write_text((prefix + "\n\n" + block + "\n") if prefix else (block + "\n"), encoding="utf-8")
 PY
-    echo "[updated] Refreshed knowledge-base pointer in $target"
+    echo "[updated] Refreshed knowledge-base bootstrap in $target"
   else
     [[ -f "$target" && -s "$target" ]] && echo "" >> "$target"
     echo "$POINTER_BLOCK" >> "$target"
-    echo "[ok] Added knowledge-base pointer to $target"
+    echo "[ok] Added knowledge-base bootstrap to $target"
   fi
 }
 
@@ -47,4 +48,4 @@ if [[ -d "${HOME}/.agents/skills/ai-kb-sync" ]]; then
   ln -sfn "${HOME}/.agents/skills/ai-kb-sync" "${HOME}/.claude/skills/ai-kb-sync"
 fi
 
-echo "Done! All Orca workspaces (Gemini, Claude Code, Codex) now automatically load pure-English personal context from ${REPO_ROOT}."
+echo "Done! All Orca engines (Gemini, Claude Code, Codex) now point to ${REPO_URL} and read POINTER.md once at session start."

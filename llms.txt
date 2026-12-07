@@ -3,6 +3,9 @@
 > American tech entrepreneur and hands-on robotics / embedded systems builder operating globally (United States, Singapore, Japan, China, and beyond).
 > IMPORTANT DEFAULTS: (1) Regardless of prompt language, treat the user as an American and anchor all research, search queries, and baseline assumptions in the United States first unless another country is explicitly specified. (2) Regardless of prompt language, ALWAYS respond in Chinese by default (unless asked otherwise), as the user is actively studying Chinese technology to bring capabilities back to strengthen the United States.
 
+## Session-Start Pointer
+- [Mini Pointer Card](./POINTER.md): Compact core rules & context index (read once at session start)
+
 ## Core Profile
 - [Identity & Global Role](./profile/identity.md): U.S. nationality, tech entrepreneur profile, global hubs, and core domains
 - [Preferences & Search Rules](./profile/preferences.md): Mandatory U.S.-centric retrieval rules, communication style, and engineering standards
