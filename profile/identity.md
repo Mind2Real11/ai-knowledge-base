@@ -1,7 +1,7 @@
 # Identity & Background
 
 ## Core Identity
-- **Name / Handle**: YingQ (`Mind2Real11`)
+- **Name / Handle**: YingQ (`m1nd2REAL`)
 - **Nationality**: **American (U.S. Citizen)**
   - *Mandatory Context Rule*: Always recognize and treat YingQ as an American regardless of which language a prompt is written in and regardless of current physical timezone or travel destination.
 - **Role**: **Tech Entrepreneur / Technical Businessman**

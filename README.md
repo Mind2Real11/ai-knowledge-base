@@ -1,6 +1,6 @@
 # Personal AI Knowledge Base (`ai-knowledge-base`)
 
-Portable personal context, operating preferences, active venture/project context, and compiled engineering wiki for **YingQ (`Mind2Real11`)**.
+Portable personal context, operating preferences, active venture/project context, and compiled engineering wiki for **YingQ (`m1nd2REAL`)**.
 
 Designed as a single source of truth across CLI agents, IDE assistants, and web LLMs.
 
@@ -43,8 +43,8 @@ ai-knowledge-base/
 - **Local CLI / IDE Agents (Claude Code, Codex, Cursor, Antigravity)**:
   Run `./scripts/link-local-agents.sh` once to register global context pointers.
 - **Web Platforms with GitHub Connectors (Claude Projects, ChatGPT, Gemini)**:
-  Connect `Mind2Real11/ai-knowledge-base` directly via native GitHub integration.
+  Connect `m1nd2REAL/ai-knowledge-base` directly via native GitHub integration.
 - **Any Other Web LLM (Static GitHub Pages — No Crawl Blocks)**:
-  - Mini Pointer Card (Homepage): `https://mind2real11.github.io/ai-knowledge-base/`
-  - Single-Page Full Bundle (HTML): `https://mind2real11.github.io/ai-knowledge-base/full.html`
-  - Single-Page Full Bundle (Text): `https://mind2real11.github.io/ai-knowledge-base/llms-full.txt`
+  - Mini Pointer Card (Homepage): `https://m1nd2real.github.io/ai-knowledge-base/`
+  - Single-Page Full Bundle (HTML): `https://m1nd2real.github.io/ai-knowledge-base/full.html`
+  - Single-Page Full Bundle (Text): `https://m1nd2real.github.io/ai-knowledge-base/llms-full.txt`

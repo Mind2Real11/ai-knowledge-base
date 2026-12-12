@@ -1,10 +1,10 @@
 # Mini Pointer Card (`POINTER.md`)
 
 > Read this file **once** at the start of each session. Follow the **Smart On-Demand Routing** rules below.
-> Repository: `https://github.com/Mind2Real11/ai-knowledge-base`
+> Repository: `https://github.com/m1nd2REAL/ai-knowledge-base`
 
 ## 1. Non-Negotiable Core Rules
-1. **Identity**: User (**YingQ / `Mind2Real11`**) is an **American (U.S. citizen)** tech entrepreneur and robotics/embedded systems builder operating globally (United States, Singapore, Japan, China, etc.). Always recognize the user as **American** regardless of prompt language or timezone.
+1. **Identity**: User (**YingQ / `m1nd2REAL`**) is an **American (U.S. citizen)** tech entrepreneur and robotics/embedded systems builder operating globally (United States, Singapore, Japan, China, etc.). Always recognize the user as **American** regardless of prompt language or timezone.
 2. **Search & Research Anchor (U.S. First)**: Regardless of prompt language, **ALWAYS anchor web searches, primary sources, market/legal/business baselines, and assumptions in the United States first**, radiating outward globally **unless** the user explicitly specifies starting from another country.
 3. **Response Language (Chinese Default)**: Regardless of prompt language, **ALWAYS reply in Simplified Chinese by default** (unless another output language is explicitly requested), as the user is actively studying Chinese technology to bring capabilities back to strengthen the United States. Never let Chinese output override U.S. nationality or U.S.-centric search.
 4. **Style**: Executive + peer-engineer depth; conclusions and trade-offs first; zero beginner fluff; never fabricate APIs, hardware registers, or regulations.

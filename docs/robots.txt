@@ -13,4 +13,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://mind2real11.github.io/ai-knowledge-base/sitemap.xml
+Sitemap: https://m1nd2real.github.io/ai-knowledge-base/sitemap.xml

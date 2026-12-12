@@ -7,7 +7,7 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DOCS_DIR = REPO_ROOT / "docs"
-PAGES_BASE_URL = "https://mind2real11.github.io/ai-knowledge-base"
+PAGES_BASE_URL = "https://m1nd2real.github.io/ai-knowledge-base"
 
 SOURCE_FILES = [
     "POINTER.md",
@@ -60,7 +60,7 @@ def render_static_html(title: str, body_markdown: str, nav_links: str = "") -> s
 
 def build_bundles_and_pages() -> None:
     bundle_lines = [
-        "# YingQ (Mind2Real11) — Complete Personal AI Context Bundle",
+        "# YingQ (m1nd2REAL) — Complete Personal AI Context Bundle",
         "",
         f"> Canonical Static Web URL: {PAGES_BASE_URL}/full.html",
         f"> Mini Pointer Card URL: {PAGES_BASE_URL}/",
@@ -153,14 +153,14 @@ def build_bundles_and_pages() -> None:
         f"- Wiki Index: {PAGES_BASE_URL}/wiki/index.html\n"
     )
     (DOCS_DIR / "index.html").write_text(
-        render_static_html("YingQ (Mind2Real11) — Personal AI Mini Pointer Card", index_body, nav_html),
+        render_static_html("YingQ (m1nd2REAL) — Personal AI Mini Pointer Card", index_body, nav_html),
         encoding="utf-8",
         newline="\n",
     )
 
     # Single-page full.html: complete compiled context in one static HTML page
     (DOCS_DIR / "full.html").write_text(
-        render_static_html("YingQ (Mind2Real11) — Complete Personal AI Knowledge Base", full_bundle_text, nav_html),
+        render_static_html("YingQ (m1nd2REAL) — Complete Personal AI Knowledge Base", full_bundle_text, nav_html),
         encoding="utf-8",
         newline="\n",
     )

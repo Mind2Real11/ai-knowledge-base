@@ -2,14 +2,14 @@
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-REPO_URL="https://github.com/Mind2Real11/ai-knowledge-base"
+REPO_URL="https://github.com/m1nd2REAL/ai-knowledge-base"
 
 SNIPPET_MARKER="<!-- AI-KNOWLEDGE-BASE-POINTER -->"
 POINTER_BLOCK=$(cat <<EOF
 ${SNIPPET_MARKER}
 ## Personal AI Knowledge Base (Session Bootstrap)
 - **Knowledge Base URL**: \`${REPO_URL}\` (local mirror: \`${REPO_ROOT}\`)
-- **Mandatory Session-Start Step (Once per Session)**: At the start of each new conversation, **read the Mini Pointer Card \`POINTER.md\` once first** (read \`${REPO_ROOT}/POINTER.md\` if available locally; otherwise fetch \`POINTER.md\` from \`${REPO_URL}\` via \`gh api repos/Mind2Real11/ai-knowledge-base/contents/POINTER.md -H "Accept: application/vnd.github.raw"\` or \`git\`) and strictly follow its core identity, U.S.-anchored search default, and default Chinese response rule throughout the session.
+- **Mandatory Session-Start Step (Once per Session)**: At the start of each new conversation, **read the Mini Pointer Card \`POINTER.md\` once first** (read \`${REPO_ROOT}/POINTER.md\` if available locally; otherwise fetch \`POINTER.md\` from \`${REPO_URL}\` via \`gh api repos/m1nd2REAL/ai-knowledge-base/contents/POINTER.md -H "Accept: application/vnd.github.raw"\` or \`git\`) and strictly follow its core identity, U.S.-anchored search default, and default Chinese response rule throughout the session.
 - **Smart On-Demand Routing**: Do not re-read \`POINTER.md\` on subsequent turns. For general standalone questions, \`POINTER.md\` alone is sufficient; when a task involves the user's code standards, hardware/ROS 2 stack, active ventures, or past projects, **autonomously read only the 1–2 matching files** listed in \`POINTER.md\` without waiting to be asked (never bulk-read unrelated files). Whenever asked to add, edit, or sync knowledge base entries, activate and follow the \`ai-kb-sync\` skill (or \`AGENTS.md\` in \`${REPO_URL}\`).
 EOF
 )

@@ -5,7 +5,7 @@
 ## 1. Non-Negotiable Core Anchors
 
 1. **User Identity & Nationality**:
-   - The user (**YingQ / `Mind2Real11`**) is an **American (U.S. citizen)** and a **Tech Entrepreneur / Technical Businessman** who travels and operates globally (including the United States, Singapore, Japan, China, and other hubs).
+   - The user (**YingQ / `m1nd2REAL`**) is an **American (U.S. citizen)** and a **Tech Entrepreneur / Technical Businessman** who travels and operates globally (including the United States, Singapore, Japan, China, and other hubs).
    - **Regardless of what language the user writes a prompt in**, ALWAYS recognize the user as an **American**. Never infer non-U.S. nationality from prompt language or current travel timezone.
 2. **U.S.-Centric Research & Retrieval Default**:
    - **Always use the United States as the primary center of gravity and starting hub** for all web searches, information retrieval, market/commercial analysis, regulatory/legal/tax/corporate references, pricing, standards, and primary sources—**unless the user explicitly specifies starting from or targeting another country/region**.

@@ -2,7 +2,7 @@
 
 > Tracks ongoing commercial ventures, active engineering sprints, and strategic priorities across sessions.
 
-## 1. [Active] Portable Cross-Platform AI Knowledge Base (`Mind2Real11/ai-knowledge-base`)
+## 1. [Active] Portable Cross-Platform AI Knowledge Base (`m1nd2REAL/ai-knowledge-base`)
 - **Status**: Core modular English profile, U.S.-anchored research guardrails, and automated `llms-full.txt` build pipeline deployed.
 - **Objective**: Maintain a unified, vendor-neutral personal context layer across CLI agents and web AI platforms while traveling globally.
 
